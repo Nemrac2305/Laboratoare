@@ -9,6 +9,10 @@
     <div id="antet">
         <h1>Lumea Formulei 1</h1>
         <p>Explorarea celui mai prestigios campionat de motorsport din lume.</p>
+        <div class="butoane-antet">
+            <button id="btn-stil">Schimbă stilul</button>
+            <button id="btn-fundal">Schimbă culoarea fundalului</button>
+        </div>
     </div>
 
     <nav>
@@ -26,12 +30,15 @@
         <h3>Ce este Formula 1?</h3>
         <p>Formula 1 reprezintă vârful ingineriei automobiliste, fiind o competiție globală unde cele mai avansate tehnologii sunt puse la încercare pe circuite din întreaga lume. Fiecare sezon este o bătălie intensă între constructori pentru titlul de Campion Mondial, iar piloții trebuie să demonstreze nu doar viteză, ci și o rezistență fizică și mentală extraordinară.</p>
         
-        <img src="img/f1.avif" alt="Logo Formula 1" style="width: 300px; float: right; margin-left: 20px;">
+        <img src="img/f1.avif" alt="Logo Formula 1" style="width: 220px; float: right; margin-left: 20px; margin-bottom: 10px;">
         
         <p>Strategia joacă un rol fundamental în fiecare cursă. Alegerea tipului de pneuri, momentul opririlor la box și gestionarea consumului de combustibil pot transforma o poziție de start modestă într-o victorie spectaculoasă. Dincolo de viteză, F1 este un joc de șah la 300 de kilometri pe oră, unde fiecare secundă contează.</p>
 
+        <div style="clear: both;"></div>
+
 <h3>Clasamentul Piloților</h3>
 <p>Iată performanțele actualizate ale primilor piloți din campionat:</p>
+<p><button id="btn-paragrafe" class="buton-js">Adaugă paragrafele în jurul tabelului</button></p>
 
 <table border="1" style="width: 80%; margin: 0 auto; border-collapse: collapse; text-align: center;">
     <thead>
@@ -111,7 +118,7 @@
 <h3>Clasamentul Constructorilor (Echipe)</h3>
 <p>Iată ierarhia actualizată a constructorilor în campionatul curent:</p>
 
-<table border="1" style="width: 60%; margin: 0 auto; border-collapse: collapse; text-align: center;">
+<table border="1" style="width: 80%; margin: 0 auto; border-collapse: collapse; text-align: center;">
     <thead>
         <tr style="background-color: #ddd;">
             <th>Loc</th>
@@ -183,8 +190,12 @@
         </tr>
     </tfoot>
 </table>
-        <h3>Tehnologia din spatele vitezăii</h3>
-        <p>Mașinile de Formula 1 sunt adevărate prototype-uri aerodinamice. Utilizarea fibrului de carbon pentru șasiu și motoarele hibride V6 turbo permit atingerea unor viteze maxime uimitoare, în timp que sistemele DRS (Drag Reduction System) ajută la depășirile pe liniile drepte.</p>
+        <h3>Tehnologia din spatele vitezei</h3>
+        <p>Mașinile de Formula 1 sunt adevărate prototype-uri aerodinamice. Utilizarea fibrei de carbon pentru șasiu și motoarele hibride V6 turbo permit atingerea unor viteze maxime uimitoare, în timp ce sistemele DRS (Drag Reduction System) ajută la depășirile pe liniile drepte.</p>
+
+        <p>În spatele fiecărei curse se află sute de ore de muncă în fabrică și în tunelul aerodinamic. Inginerii modelează fiecare element al caroseriei — aripile față și spate, podeaua și difuzorul — pentru a genera cât mai multă forță de apăsare (downforce), care menține mașina lipită de asfalt în virajele rapide. Totul este calculat la milimetru, deoarece o mică modificare a formei poate schimba echilibrul mașinii și timpul pe tur.</p>
+
+        <p>Un alt aspect esențial este unitatea de putere hibridă: motorul termic V6 turbo lucrează împreună cu sistemele electrice care recuperează energia din frânare și din gazele de evacuare. Piloții au la dispoziție un volan plin de butoane, de unde pot regla frânarea, diferențialul sau modul de livrare a puterii, în timp ce echipa de la box urmărește sute de senzori de telemetrie pentru a decide strategia de pneuri și momentul opririlor la box.</p>
         
         <img src="img/antonelli.jpg" alt="Fotografie circuit F1" style="width: 500px; display: block; margin: 20px auto;">
     </div>
@@ -192,5 +203,6 @@
     <footer>
         <p>Copyright FSA gr. 134x 2026–2027 – Tudoroiu Carmen-Mihaela</p>
     </footer>
+    <script src="js/scripturi.js"></script>
 </body>
 </html>
