@@ -4,21 +4,30 @@
 <meta charset="UTF-8">
 <title>Cuprins</title>
 <link id="stylesheet" rel="stylesheet" href="css/stil1.css">
-</style>
 </head>
 <body>
     <div id="antet">
-        <h1>Bun venit pe acest site! </h1>
-        <h2 style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; font-style: italic;">Pagina principală - cuprinsul proiectului, prezentarea generală a acestuia și navigarea către celelalte pagini</h2>
-        <img src="img/logof1.png" alt="Logo-ul Formulei 1"; style="width: 200px; height: auto; float: right; margin-left: 15px;">
-       <img class="animata" src="img/logofide.webp" alt="Logo-ul Federației internaționale de șah" style="width: 100px; height: auto; float: right; margin-top: 1.6cm; margin-left: 35px;">
+        <div class="titlu">
+            <img src="img/logof1.png" alt="Logo-ul Formulei 1" class="logo-f1">
+            <div>
+                <h1>Bun venit pe acest site! </h1>
+                <h2 style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; font-style: italic;">Pagina principală - cuprinsul proiectului, prezentarea generală a acestuia și navigarea către celelalte pagini</h2>
+            </div>
+        </div>
+        <img class="animata" src="img/logofide.webp" alt="Logo-ul Federației internaționale de șah">
+        <div class="butoane-antet">
+            <button id="btn-stil">Schimbă stilul</button>
+            <button id="btn-fundal">Schimbă culoarea fundalului</button>
+        </div>
     <nav>
         <ul>
-            <li class="b1"><a href="pagina1.html">Pagina 1</a></li>
-            <li class="b2"><a href="pagina2.html">Pagina 2</a></li>
-            <li class="b3"><a href="pagina3.html">Pagina 3</a></li>ș
+            <li class="activ"><a href="index.html">Acasă</a></li>
+            <li><a href="pagina1.html">Șah</a></li>
+            <li><a href="pagina2.html">Formula 1</a></li>
+            <li><a href="pagina3.html">Aplicație</a></li>
         </ul>
     </nav>
+    </div>
     <br></br>
     <br></br>
     <div id="main">
@@ -35,5 +44,6 @@
     <footer>
         <p style="background-color:azure">© Copyright FSA gr. 1343a 2026-2027 - Tudoroiu Carmen-Mihaela</p>
     </footer>
+    <script src="js/scripturi.js"></script>
 </body>
 </html>
