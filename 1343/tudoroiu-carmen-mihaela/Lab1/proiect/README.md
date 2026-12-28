@@ -2,7 +2,7 @@
 
 ## Calculul variantei
 
-Nume de familie, **Tudoroiu**, are 8 litere. Așadar:
+Numele meu de familie, **Tudoroiu**, are 8 litere. Așadar:
 
 - L = 8
 - 8 mod 4 = 0
