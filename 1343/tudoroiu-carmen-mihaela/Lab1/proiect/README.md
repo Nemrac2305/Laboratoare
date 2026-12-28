@@ -58,7 +58,7 @@ Am implementat adăugarea, modificarea (formularul se completează cu datele că
  
  **Cum am rezolvat-o:** Am actualizat fișierele CSS și JS, asigurându-mă că folderul `css` și `js` sunt în interiorul folderului `proiect`. De asemenea, am mutat dimensiunile imaginilor din stiluri inline (HTML) în fișierele CSS folosind clase specifice și proprietatea `max-width`, pentru a forța afișarea corectă indiferent de server sau rezoluția originală a imaginilor.
  
-## Tehnici suplimentare folosite (explicate)
+## Tehnici suplimentare folosite
 
 - **Flexbox** – este un model de așezare în pagină care permite alinierea și distribuirea elementelor într-un container. Prin `display: flex` pe container, elementele copil devin elemente flexibile și sunt așezate implicit pe un singur rând (axa principală orizontală), putând fi aliniate pe verticală cu `align-items: center`. Proprietatea `gap` stabilește o distanță fixă între elementele flexibile fără a mai fi nevoie de margini individuale, iar `flex-wrap: wrap` permite elementelor să treacă automat pe rândul următor atunci când nu mai încap pe o singură linie, astfel încât pagina se adaptează la lățimi mai mici ale ferestrei. Am folosit Flexbox pentru meniul orizontal, pentru antetul din `index.html` (logo-ul F1 lângă text) și pentru galeria celor două fotografii din `pagina1.html`.
 
