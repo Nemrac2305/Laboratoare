@@ -64,6 +64,12 @@ Am implementat adăugarea, modificarea (formularul se completează cu datele că
 
 - **Expresii regulate** – sunt șabloane folosite pentru a verifica dacă un text respectă o anumită regulă. Expresia `/^\d+([.,]\d{1,2})?$/` verifică prețul astfel: `^` și `$` marchează începutul și sfârșitul textului (toată valoarea trebuie să respecte modelul), `\d+` cere una sau mai multe cifre pentru partea întreagă, `[.,]` acceptă punct sau virgulă ca separator zecimal, iar `\d{1,2}` cere una sau două zecimale; grupul `([.,]\d{1,2})?` este opțional datorită semnului `?`, deci prețul poate fi și un număr întreg. Am folosit expresia la validarea prețului în pagina 3, împreună cu verificarea `Number(...) > 0`.
 
-## Declarația privind utilizarea instrumentelor AI (secțiunea 4)
+## Probleme de deployment pe GitHub Pages
+ 
+ **Problema întâlnită:** Site-ul afișa imaginile uriașe și nu aplica stilurile corect, deși local (Live Server) totul arăta bine. După analiză, s-a constatat că pe GitHub erau urcate versiuni vechi ale fișierelor `stil1.css`, `stil2.css` și `scripturi.js`, iar procesul de deployment (GitHub Actions) nu actualizase fișierele chiar dacă acestea apăreau în repository.
+ 
+ **Cum am rezolvat-o:** Am actualizat fișierele CSS și JS, asigurându-mă că folderul `css` și `js` sunt în interiorul folderului `proiect`. De asemenea, am mutat dimensiunile imaginilor din stiluri inline (HTML) în fișierele CSS folosind clase specifice și proprietatea `max-width`, pentru a forța afișarea corectă indiferent de server sau rezoluția originală a imaginilor.
+ 
+ ## Declarația privind utilizarea instrumentelor AI 
 
 Nu am apelat la modele de inteligență artificială în realizarea acestui proiect. Am testat fiecare modificare în browser, folosind extensia Live Server. Nu am folosit biblioteci, framework-uri sau șabloane descărcate, doar HTML, CSS și JavaScript.
