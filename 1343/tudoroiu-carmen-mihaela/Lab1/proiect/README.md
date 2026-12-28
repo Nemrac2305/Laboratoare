@@ -52,6 +52,12 @@ Am implementat adăugarea, modificarea (formularul se completează cu datele că
 **Validarea:** câmpurile text nu pot fi goale sau doar spații, prețul trebuie să fie număr > 0 cu cel mult 2 zecimale (verificat cu expresie regulată de tip REGEX), iar mesajele de eroare apar lângă formular fără să salveze înregistrarea greșită.  
 **Problema întâlnită și soluția:** câmpul numeric permitea mai multe zecimale și browserul afișa propriile mesaje, așa că am pus `novalidate` pe formular și validare în JavaScript; `fetch` nu funcționează pe `file://`, deci pagina se testează cu Live Server.
 
+## Probleme de deployment pe GitHub Pages
+ 
+ **Problema întâlnită:** Site-ul afișa imaginile uriașe și nu aplica stilurile corect, deși local (Live Server) totul arăta bine. După analiză, s-a constatat că pe GitHub erau urcate versiuni vechi ale fișierelor `stil1.css`, `stil2.css` și `scripturi.js`, iar procesul de deployment (GitHub Actions) nu actualizase fișierele chiar dacă acestea apăreau în repository.
+ 
+ **Cum am rezolvat-o:** Am actualizat fișierele CSS și JS, asigurându-mă că folderul `css` și `js` sunt în interiorul folderului `proiect`. De asemenea, am mutat dimensiunile imaginilor din stiluri inline (HTML) în fișierele CSS folosind clase specifice și proprietatea `max-width`, pentru a forța afișarea corectă indiferent de server sau rezoluția originală a imaginilor.
+ 
 ## Tehnici suplimentare folosite (explicate)
 
 - **Flexbox** – este un model de așezare în pagină care permite alinierea și distribuirea elementelor într-un container. Prin `display: flex` pe container, elementele copil devin elemente flexibile și sunt așezate implicit pe un singur rând (axa principală orizontală), putând fi aliniate pe verticală cu `align-items: center`. Proprietatea `gap` stabilește o distanță fixă între elementele flexibile fără a mai fi nevoie de margini individuale, iar `flex-wrap: wrap` permite elementelor să treacă automat pe rândul următor atunci când nu mai încap pe o singură linie, astfel încât pagina se adaptează la lățimi mai mici ale ferestrei. Am folosit Flexbox pentru meniul orizontal, pentru antetul din `index.html` (logo-ul F1 lângă text) și pentru galeria celor două fotografii din `pagina1.html`.
@@ -64,12 +70,6 @@ Am implementat adăugarea, modificarea (formularul se completează cu datele că
 
 - **Expresii regulate** – sunt șabloane folosite pentru a verifica dacă un text respectă o anumită regulă. Expresia `/^\d+([.,]\d{1,2})?$/` verifică prețul astfel: `^` și `$` marchează începutul și sfârșitul textului (toată valoarea trebuie să respecte modelul), `\d+` cere una sau mai multe cifre pentru partea întreagă, `[.,]` acceptă punct sau virgulă ca separator zecimal, iar `\d{1,2}` cere una sau două zecimale; grupul `([.,]\d{1,2})?` este opțional datorită semnului `?`, deci prețul poate fi și un număr întreg. Am folosit expresia la validarea prețului în pagina 3, împreună cu verificarea `Number(...) > 0`.
 
-## Probleme de deployment pe GitHub Pages
- 
- **Problema întâlnită:** Site-ul afișa imaginile uriașe și nu aplica stilurile corect, deși local (Live Server) totul arăta bine. După analiză, s-a constatat că pe GitHub erau urcate versiuni vechi ale fișierelor `stil1.css`, `stil2.css` și `scripturi.js`, iar procesul de deployment (GitHub Actions) nu actualizase fișierele chiar dacă acestea apăreau în repository.
- 
- **Cum am rezolvat-o:** Am actualizat fișierele CSS și JS, asigurându-mă că folderul `css` și `js` sunt în interiorul folderului `proiect`. De asemenea, am mutat dimensiunile imaginilor din stiluri inline (HTML) în fișierele CSS folosind clase specifice și proprietatea `max-width`, pentru a forța afișarea corectă indiferent de server sau rezoluția originală a imaginilor.
- 
  ## Declarația privind utilizarea instrumentelor AI 
 
 Nu am apelat la modele de inteligență artificială în realizarea acestui proiect. Am testat fiecare modificare în browser, folosind extensia Live Server. Nu am folosit biblioteci, framework-uri sau șabloane descărcate, doar HTML, CSS și JavaScript.
